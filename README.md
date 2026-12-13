@@ -15,3 +15,5 @@ I also used 2 capacitors and 2 transistors
 These are the images of the projects pcb  and  schematic respectively.
 
 Using JLCPCB for the PCB and aliexpress for the other components.
+## Use 
+I also vibe coded some basic code for the tft screen because I didnt really know c++. I added some text .
