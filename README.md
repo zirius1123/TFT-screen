@@ -16,4 +16,4 @@ These are the images of the projects pcb  and  schematic respectively.
 
 Using JLCPCB for the PCB and aliexpress for the other components.
 ## Use 
-I also vibe coded some basic code for the tft screen because I didnt really know c++. I added some text .
+I also vibe coded some basic code for the tft screen because I didnt really know c++. It currently receives input from the matrix, but I'll add code for the screen later on, focusing on input for now.
